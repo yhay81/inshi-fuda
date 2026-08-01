@@ -1,0 +1,16 @@
+{
+  "name": "因子札",
+  "short_name": "因子札",
+  "description": "9桁と因子・サポート条件だけを7日間置く非公式の募集札",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f0e9",
+  "theme_color": "#10172a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

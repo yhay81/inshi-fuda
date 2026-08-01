@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f2f0e9"/>
+  <rect x="42" y="42" width="1116" height="546" rx="28" fill="#10172a"/>
+  <circle cx="1105" cy="94" r="135" fill="none" stroke="#34405b" stroke-width="2"/>
+  <circle cx="86" cy="570" r="145" fill="none" stroke="#34405b" stroke-width="2"/>
+  <g transform="translate(92 88)">
+    <g fill="#080d19" stroke="#53607c" stroke-width="2">
+      <rect x="0" y="0" width="72" height="100" rx="8"/><rect x="82" y="0" width="72" height="100" rx="8"/><rect x="164" y="0" width="72" height="100" rx="8"/>
+      <rect x="246" y="0" width="72" height="100" rx="8"/><rect x="328" y="0" width="72" height="100" rx="8"/><rect x="410" y="0" width="72" height="100" rx="8"/>
+      <rect x="492" y="0" width="72" height="100" rx="8"/><rect x="574" y="0" width="72" height="100" rx="8"/><rect x="656" y="0" width="72" height="100" rx="8"/>
+    </g>
+    <g fill="#f7df87" font-family="monospace" font-size="55" font-weight="700" text-anchor="middle">
+      <text x="36" y="68">1</text><text x="118" y="68">2</text><text x="200" y="68">3</text><text x="282" y="68">4</text><text x="364" y="68">5</text>
+      <text x="446" y="68">6</text><text x="528" y="68">7</text><text x="610" y="68">8</text><text x="692" y="68">9</text>
+    </g>
+  </g>
+  <g transform="translate(132 285)">
+    <path d="M95 70H260M340 70H505M585 70H750" stroke="#59647b" stroke-width="5"/>
+    <g fill="#1c263d" stroke-width="14">
+      <circle cx="55" cy="70" r="52" stroke="#4a7fd7"/><circle cx="300" cy="70" r="52" stroke="#d85e5e"/><circle cx="545" cy="70" r="52" stroke="#65a867"/><circle cx="790" cy="70" r="52" stroke="#ddd9cd"/>
+    </g>
+    <g fill="#fff" font-family="sans-serif" font-size="25" font-weight="800" text-anchor="middle">
+      <text x="55" y="79">青</text><text x="300" y="79">赤</text><text x="545" y="79">固</text><text x="790" y="79">白</text>
+    </g>
+    <g fill="#e6e9f0" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+      <text x="55" y="150">パワー ★9</text><text x="300" y="150">中距離 ★6</text><text x="545" y="150">固有 ★3</text><text x="790" y="150">白因子</text>
+    </g>
+  </g>
+  <g transform="translate(92 520)">
+    <g fill="#deb654"><rect x="0" y="0" width="100" height="8" rx="4"/><rect x="112" y="0" width="100" height="8" rx="4"/><rect x="224" y="0" width="100" height="8" rx="4"/><rect x="336" y="0" width="100" height="8" rx="4"/><rect x="448" y="0" width="100" height="8" rx="4"/><rect x="560" y="0" width="100" height="8" rx="4"/></g>
+    <rect x="672" y="0" width="100" height="8" rx="4" fill="#3e485e"/>
+  </g>
+  <g transform="translate(990 270)">
+    <rect width="166" height="200" rx="18" fill="#fffefa" stroke="#10172a" stroke-width="5"/>
+    <circle cx="43" cy="45" r="20" fill="#10172a" stroke="#4a7fd7" stroke-width="9"/>
+    <circle cx="83" cy="45" r="20" fill="#10172a" stroke="#d85e5e" stroke-width="9"/>
+    <circle cx="123" cy="45" r="20" fill="#10172a" stroke="#65a867" stroke-width="9"/>
+    <path d="M29 98h108M29 126h108M29 154h70" stroke="#c9c4b7" stroke-width="9" stroke-linecap="round"/>
+    <rect x="112" y="142" width="27" height="27" rx="13" fill="#deb654"/>
+  </g>
+  <g font-family="sans-serif">
+    <text x="92" y="64" fill="#e6e9f0" font-size="20" font-weight="700" letter-spacing="5">INSHI FUDA</text>
+    <text x="930" y="535" fill="#e6e9f0" font-size="34" font-weight="800">因子札</text>
+    <text x="930" y="566" fill="#aeb6c7" font-size="16">9桁と条件だけ。</text>
+  </g>
+</svg>
